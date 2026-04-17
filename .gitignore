@@ -1,0 +1,29 @@
+# Build outputs
+bin/
+obj/
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+ipch/
+
+# Precompiled headers
+*.pch
+
+# vcpkg
+vcpkg_installed/

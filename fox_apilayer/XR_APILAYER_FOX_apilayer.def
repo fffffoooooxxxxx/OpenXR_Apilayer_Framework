@@ -1,0 +1,6 @@
+; XR_APILAYER_FOX_apilayer.def - Module definition file
+LIBRARY XR_APILAYER_FOX_apilayer
+
+EXPORTS
+    xrNegotiateLoaderApiLayerInterface
+    getVersionString
